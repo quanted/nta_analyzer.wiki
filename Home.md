@@ -1,4 +1,5 @@
 install anaconda for python 2
+
 conda update -n base -c defaults conda
 
 conda create -n py27 python=2.7 anaconda
