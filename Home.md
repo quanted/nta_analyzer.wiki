@@ -11,3 +11,6 @@ conda install pymysql
 
 add the environment in pycharm, add local, add existing interpreter
 
+https://stackoverflow.com/questions/42746732/use-conda-environment-in-pycharm
+
+
