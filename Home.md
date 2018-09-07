@@ -17,6 +17,11 @@ https://stackoverflow.com/questions/42746732/use-conda-environment-in-pycharm
 
 environment location: C:\Users\lan_id\AppData\Local\Continuum\anaconda3\envs\py27
 
+also install activetcl for tkinter in python 3
+
+https://www.activestate.com/activetcl/downloads
+
+
 
 
 
